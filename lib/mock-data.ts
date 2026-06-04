@@ -13,5 +13,5 @@ export interface User {
 }
 
 export function generateShortUrl(shortCode: string): string {
-  return `http://3.85.14.227/${shortCode}`
+  return `${process.env.NEXT_PUBLIC_API_URL}/${shortCode}`
 }
